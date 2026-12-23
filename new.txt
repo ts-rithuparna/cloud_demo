@@ -1,1 +1,11 @@
+<<<<<<< HEAD
 This is feature 1 
+=======
+<<<<<<< HEAD
+This is feature 1
+This is feature 2
+=======
+This is feature 1 
+This is feature 3 
+>>>>>>> d854903 (feat:This is feature 3)
+>>>>>>> 6310abb (feat:This is feature 3)
