@@ -1,3 +1,4 @@
 Application working
 Feature 2 added
 BUG introduced
+Feature 4 added
